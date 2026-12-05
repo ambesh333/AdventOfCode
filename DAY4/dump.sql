@@ -1,0 +1,29 @@
+rgbrgbrgbr
+?rv
+o??v???y
+??bg?v??
+??b?????
+???
+
+1. job is to give minimal instructions such that the code matches
+2. six colors: red (r), orange (o), yellow (y), green (g), blue (b), and violet (v).
+
+
+rgbrgbrgbr -> rgb -> 3 
+
+?rv -> vr -> 2
+
+o??v???y - > ovyvo.ovyvo -> 5
+
+??bg?v?? -> bvbg.bvbg -> 4
+
+??b????? -> b -> 1
+
+??? -> 1
+
+total -> 16
+
+
+1. first and last should be equal
+
+
